@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Caju Smash Burger | O Melhor de Aracaju</title>
+   <link rel="stylesheet" href="stylecard.css">
+    
+   
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="#fd7e14" class="bi bi-egg-fried me-2" viewBox="0 0 16 16">
+                    <path d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+                    <path d="M13.997 5.17a5 5 0 0 0-8.101-4.09A5 5 0 0 0 1.28 9.342a5 5 0 0 0 8.336 5.109 3.5 3.5 0 0 0 5.201-4.065 3.001 3.001 0 0 0-.822-5.216zm-1-.034a1 1 0 0 0 .668.977 2.001 2.001 0 0 1 .547 3.478 1 1 0 0 0-.341 1.113 2.5 2.5 0 0 1-3.715 2.905 1 1 0 0 0-1.262.152 4 4 0 0 1-6.67-4.087 1 1 0 0 0-.2-1 4 4 0 0 1 3.693-6.61 1 1 0 0 0 .8-.2 4 4 0 0 1 6.48 3.273z"/>
+                </svg>
+                CAJU SMASH
+            </a>
+    
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+          <ul class="navbar-nav ms-auto align-items-center">
+    <li class="nav-item">
+        <a class="nav-link active" href="#">Início</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="#cardapio">Cardápio</a>
+    </li>
+    
+    <li class="nav-item">
+        <a class="nav-link" href="https://www.instagram.com/restaurante.caju.hamburgueria/" target="_blank">Instagram</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="https://www.bing.com/maps/search?FORM=HDRSC6&style=r&q=Caju+Gastr%C3%B4%2C+Rua+Aloisio+Rodrigo+Teti+Filho+305%2C+Aracaju-Sergipe%2C+49025-800%2C+Brasil&ss=id.local_ypid%3A%22YNE33AA569B3677AA1%22&st=Caju+Gastr%C3%B4&sfa=Rua+Aloisio+Rodrigo+Teti+Filho+305%2C+Aracaju-Sergipe%2C+49025-800%2C+Brasil&cp=-10.948841%7E-37.059532&lvl=16" target="_blank">Localização</a>
+    </li>
+
+    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+        <button class="btn btn-outline-light" type="button">
+            🛒 Carrinho <span id="contador-carrinho" class="badge bg-danger">0</span>
+        </button>
+    </li>
+</ul>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <h1 class="hero-title display-4">A verdadeira experiência Smash</h1>
+            <p class="lead mb-4">Carne fresca, pão na chapa e um sabor inesquecível na sua cidade.</p>
+            <a href="#cardapio" class="btn btn-pedir btn-lg px-5 rounded-pill">Ver Cardápio</a>
+        </div>
+    </header>
+
+    <section id="cardapio" class="container my-5">
+        <h2 class="text-center mb-5 fw-bold">Nossos Lanches</h2>
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Caju Clássico">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Caju Clássico</h5>
+                        <p class="card-text text-muted">Pão brioche, 2 smash burgers de 80g, queijo cheddar derretido e nosso molho especial.</p>
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <span class="preco">R$ 28,90</span>
+                            <button class="btn btn-pedir" onclick="adicionarAoCarrinho('Caju Clássico')">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                  <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Smash Bacon" style="height: 250px; object-fit: cover;">
+      
+                    
+
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Smash Bacon Oliveira</h5>
+                        <p class="card-text text-muted">Pão brioche, 2 smash burgers, muito bacon crocante, cebola caramelizada e cheddar.</p>
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <span class="preco">R$ 34,90</span>
+                            <button class="btn btn-pedir" onclick="adicionarAoCarrinho('Smash Bacon')">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                 <img src="https://images.pexels.com/photos/115740/pexels-photo-115740.jpeg?auto=compress&cs=tinysrgb&w=600" class="card-img-top" alt="Fritas Rústicas" style="height: 250px; object-fit: cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Fritas Rústicas</h5>
+                        <p class="card-text text-muted">Porção de batatas fritas rústicas, crocantes por fora e macias por dentro.</p>
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <span class="preco">R$ 14,90</span>
+                            <button class="btn btn-pedir" onclick="adicionarAoCarrinho('Fritas Rústicas')">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Crispy Chicken">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Caju Crispy Chicken</h5>
+                        <p class="card-text text-muted">Sobrecoxa de frango empanada super crocante, maionese temperada, alface americana e tomate no pão brioche.</p>
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <span class="preco">R$ 26,90</span>
+                            <button class="btn btn-pedir" onclick="adicionarAoCarrinho('Caju Crispy Chicken')">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1525059696034-4967a8e1dca2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Veggie Burger">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Veggie Caju</h5>
+                        <p class="card-text text-muted">Hambúrguer 100% vegetal, queijo prato derretido, cebola roxa e nossa salada fresca da casa.</p>
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <span class="preco">R$ 32,90</span>
+                            <button class="btn btn-pedir" onclick="adicionarAoCarrinho('Veggie Caju')">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Milkshake">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold">Milkshake Wallace</h5>
+                        <p class="card-text text-muted">Sorvete artesanal batido com muita paçoca, chantilly e generosa calda de caramelo. O toque final perfeito.</p>
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <span class="preco">R$ 18,90</span>
+                            <button class="btn btn-pedir" onclick="adicionarAoCarrinho('Milkshake Suprema')">Adicionar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">© 2026 Caju Smash Burger. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="app.js"></script>
+   
+</body>
+</html>

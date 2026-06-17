@@ -1,0 +1,61 @@
+   body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        /* Estilos do Cabeçalho */
+        .navbar-brand {
+            font-weight: 800;
+            color: #fd7e14 !important;
+            font-size: 1.5rem;
+        }
+        
+        /* Área de Destaque */
+        .destaque-section {
+            background-color: #212529;
+            color: white;
+            padding: 60px 0;
+            border-bottom: 5px solid #fd7e14;
+        }
+        .destaque-img {
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            max-height: 300px;
+            object-fit: cover;
+            width: 100%;
+        }
+        .frase-apresentacao {
+            font-weight: 800;
+            line-height: 1.2;
+        }
+
+        /* Estilos da Área de Login */
+        .login-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            margin-top: -40px; /* Faz o card de login subir um pouco sobre a área escura */
+            background: white;
+            z-index: 10;
+            position: relative;
+        }
+        .btn-primario {
+            background-color: #fd7e14;
+            color: white;
+            font-weight: bold;
+            border: none;
+            padding: 12px;
+        }
+        .btn-primario:hover {
+            background-color: #e36a00;
+            color: white;
+        }
+        .text-orange {
+            color: #fd7e14;
+        }
+        .text-orange:hover {
+            color: #e36a00;
+        }
